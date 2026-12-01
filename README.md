@@ -61,8 +61,8 @@ The project contains three tables:
 ### 2. Category Wise Revenue
 ![Category Wise Revenue](Screenshots/02_Category_Wise_Revenue.png)
 
-### 3. Category Wise Revenue Analysis
-![Category Wise Revenue Analysis](Screenshots/03_Category_Wise_Revenue.png)
+### 3. Top 5 Categories
+![Top 5 Categories](Screenshots/03_Top_5_Categories.png)
 
 ### 4. Customer Segment Analysis
 ![Customer Segment](Screenshots/04_Customer_Segment.png)
@@ -71,7 +71,7 @@ The project contains three tables:
 ![Top 3 Customers](Screenshots/05_Top3_Customers_By_Region.png)
 
 ### 6. Monthly Sales by City
-![Monthly Sales](Screenshots/06.Monthly_Sales_By_City.png)
+![Monthly Sales Analysis](Screenshots/06_Monthly_Sales_By_City.png)
 
 ### Author
 Dulam Vikas D A

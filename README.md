@@ -62,7 +62,7 @@ The project contains three tables:
 ![Category Wise Revenue](Screenshots/02_Category_Wise_Revenue.png)
 
 ### 3. Top 5 Categories
-![Top 5 Categories](Screenshots/03_Top_5_Categories.png)
+![Top 5 Categories](Screenshots/03_Top5_Categories.png)
 
 ### 4. Customer Segment Analysis
 ![Customer Segment](Screenshots/04_Customer_Segment.png)
